@@ -5,3 +5,5 @@ The code supports the architectural project LES Community Clouds, where the full
 
 ### TL;DR
 Vehicles operate as behavioral agents simulating dérive-based movement.
+
+<img src="screenshot.png" width="600">
